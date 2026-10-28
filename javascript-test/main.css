@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+.menu {
+    background:lightblue;
+    font-size: 150%;
+    padding: 20px;
+    position: fixed;
+    right: -300px;
+    top: 0;
+    height: 100%;
+    width: 300px;
+    text-align: center;
+    transition: right 1s linear;
+
+}
+
+.active {
+    right: 0;
+}

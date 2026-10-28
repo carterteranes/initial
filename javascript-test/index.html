@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript exercise</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<button onclick="change()">Click me...</button>
+
+<div class="menu">
+    Hello World!
+</div>
+
+    <script>
+        function change() {
+            console.log('it works!');
+            document.querySelector(".menu").classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>
