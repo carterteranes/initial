@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    padding: 0px;
+    margin: 0px;
+}
+
+h1{
+    break-after: page;
+    font-weight: 400;
+}
+
+h2{
+    font-weight: 400;
+    font-size: 8pt;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    font-size: 12pt;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+br{
+    break-after: page;
+}
+
+img{
+    display: block;
+    width: 100%;
+}
+
+@page {
+    size: 8.5in 11in;
+    margin: .5in;
+}
+
+@page :right {
+    margin-left: 2in;
+}
+
+@page :left {
+    margin-right: 2in;
+}

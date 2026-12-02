@@ -1,0 +1,37 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    padding: 0px;
+    margin: 0px;
+}
+
+img{
+    display: block;
+    width: 100%;
+    break-after: page;
+
+}
+
+p{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5em;
+}
+
+br{
+  text-indent: -1em;
+}
+
+@page {
+    size: 8.5in 11in;
+    margin: .5in;
+}
+
+@page :right {
+margin-left: 5.5in;
+}
+
+@page :left {
+  margin-right: 5.5in;
+}

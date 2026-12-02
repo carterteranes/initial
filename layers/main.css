@@ -1,0 +1,85 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    width: 100%;
+}
+
+img{
+    display: block;
+    break-after: page;
+    max-width: 40%;
+}
+
+p{
+    display: block;
+    break-after: page;
+}
+
+h1{
+        font-size: 4em;
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2em;
+    font-weight: 400;
+    padding-left: 1em;
+    text-indent: -1em;
+    padding-bottom: 0;
+    padding-top: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.text-box{
+    break-after: page;
+}
+
+.layer3 img{
+    max-width: 60%;
+    break-after: page;
+}
+
+.layer5 img{
+    max-width: 30%;
+    break-after: page;
+}
+
+.layer6 img{
+    max-width: 80%;
+    break-after: page;
+}
+
+.layer7 img{
+    max-width: 50%;
+    break-after: page;
+}
+
+.layer10 img{
+    max-width: 100%;
+    break-after: page;
+}
+
+@page {
+    size: 8.5in 11in;
+    margin: .5in;
+}
+
+@page :right {
+    margin-left: 2in;
+}
+
+@page :left {
+    margin-right: 2in;
+}
+
+.header{
+    text-align: center;
+}
